@@ -108,7 +108,7 @@ function Delete()
 </script>
 ```
 calc.css
-calc.css
+
 body {
   background:pink;
   font-family: "Segoe UI", Arial, sans-serif;
