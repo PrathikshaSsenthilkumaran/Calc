@@ -26,12 +26,33 @@ Publish the website in Localhost.
 
 ## PROGRAM :
 ```
-calc.html
-
 <html>
 <head>
   <title>My Calculator</title>
   <link rel="stylesheet" href="calc.css">
+  <script>
+function Append(x)
+{
+    document.getElementById('t1').value+=x;
+}
+
+function Result()
+{
+    var expr=document.getElementById('t1').value;
+    document.getElementById('t1').value=eval(expr);
+}
+
+function AC()
+{
+    document.getElementById('t1').value='';
+}
+function Delete()
+{
+    var x = document.getElementById('t1').value;
+    document.getElementById('t1').value = x.slice(0, -1);
+}
+</script>
+
 </head>
 <body>
   <h1>prathiksha.S-(26002593)</h1>
@@ -39,7 +60,7 @@ calc.html
   <div class="parent">
     <h2>MY CALCULATOR</h2>
     
-<input type="text" id="display" readonly>
+<input type="text" id="t1" readonly>
 
 <br><br>
 
@@ -71,35 +92,31 @@ calc.html
 
 <br>
 
-<button class="special" onclick="Clear()">AC</button>
-<button class="special" onclick="Del()">DEL</button>
+<button onclick="AC()">AC</button>
+<button onclick="Delete()">DEL</button>
 
 </div>
 
 </body>
 </html>
-
-calc.css
-
-
-
+<style>
 body {
   background:pink;
   font-family: "Segoe UI", Arial, sans-serif;
   text-align: center;
-  margin:0;
+  margin:30px;
   padding:30px;
   
 }
 
-parent {
-  width: 280px;
+.parent{
+  width: 500px;
   margin: 100px auto;
   padding: 20px;
-  background:white;
-  border:4px solid;
+  background:transparent;
+  border:4px solid black;
   border-radius: 20px;
-  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
+  box-shadow:  10px 25px rgba(0, 0, 0, 0.25);
 }
 
 
@@ -109,7 +126,7 @@ parent {
   font-size: 24px;
   text-align: right;
   padding: 5px 10px;
-  border: 2px solid ;
+  border: 2px solid black;
   border-radius: 10px;
 }
 
@@ -146,39 +163,12 @@ button:active {
 h1 {
   color: violet;
 }
+<\style>
 
-calc.js
-
-<html>
-<head>
-<title>Interactivity</title>
-
-<script>
-function Append(x)
-{
-    document.getElementById('t1').value+=x;
-}
-
-function Result()
-{
-    var expr=document.getElementById('t1').value;
-    document.getElementById('t1').value=eval(expr);
-}
-
-function AC()
-{
-    document.getElementById('t1').value='';
-}
-function Delete()
-{
-    var x = document.getElementById('t1').value;
-    document.getElementById('t1').value = x.slice(0, -1);
-}
-</script>
 ```
 
 #OUTPUT:
-![alt text](<Screenshot (77).png>)
+![alt text](<Screenshot (80).png>)
 
 
 

@@ -1,6 +1,4 @@
-<html>
-<head>
-<title>Interactivity</title>
+
 
 <script>
 function Append(x)

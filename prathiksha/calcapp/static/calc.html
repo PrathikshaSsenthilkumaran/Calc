@@ -3,6 +3,29 @@
 <head>
   <title>My Calculator</title>
   <link rel="stylesheet" href="calc.css">
+  <script>
+function Append(x)
+{
+    document.getElementById('t1').value+=x;
+}
+
+function Result()
+{
+    var expr=document.getElementById('t1').value;
+    document.getElementById('t1').value=eval(expr);
+}
+
+function AC()
+{
+    document.getElementById('t1').value='';
+}
+function Delete()
+{
+    var x = document.getElementById('t1').value;
+    document.getElementById('t1').value = x.slice(0, -1);
+}
+</script>
+
 </head>
 <body>
   <h1>prathiksha.S-(26002593)</h1>
@@ -10,7 +33,7 @@
   <div class="parent">
     <h2>MY CALCULATOR</h2>
     
-<input type="text" id="display" readonly>
+<input type="text" id="t1" readonly>
 
 <br><br>
 
@@ -42,11 +65,76 @@
 
 <br>
 
-<button class="special" onclick="Clear()">AC</button>
-<button class="special" onclick="Del()">DEL</button>
+<button onclick="AC()">AC</button>
+<button onclick="Delete()">DEL</button>
 
 </div>
 
 </body>
 </html>
+<style>
+body {
+  background:pink;
+  font-family: "Segoe UI", Arial, sans-serif;
+  text-align: center;
+  margin:30px;
+  padding:30px;
+  
+}
+
+.parent{
+  width: 500px;
+  margin: 100px auto;
+  padding: 20px;
+  background:transparent;
+  border:4px solid black;
+  border-radius: 20px;
+  box-shadow:  10px 25px rgba(0, 0, 0, 0.25);
+}
+
+
+#t1 {
+  width: 100%;
+  height: 50px;
+  font-size: 24px;
+  text-align: right;
+  padding: 5px 10px;
+  border: 2px solid black;
+  border-radius: 10px;
+}
+
+button {
+  width: 55px;
+  height: 55px;
+  margin: 8px;
+  font-size: 20px;
+  border: none;
+  border-radius: 12px;
+  background:goldenrod;
+  color: white;
+  cursor: pointer;
+}
+
+button:hover {
+  background:pink;
+}
+
+button:active {
+  transform: scale(0.92);
+}
+
+.special {
+  background:black;
+}
+
+
+
+.special:hover {
+  background:black;
+}
+
+h1 {
+  color: violet;
+}
+<\style>
 
