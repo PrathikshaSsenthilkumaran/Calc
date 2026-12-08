@@ -78,7 +78,6 @@ calc.html
 </body>
 </html>
 ```
-
 calc.js
 <html>
 <head>
@@ -108,7 +107,6 @@ function Delete()
 </script>
 ```
 calc.css
-
 body {
   background:pink;
   font-family: "Segoe UI", Arial, sans-serif;
@@ -173,13 +171,3 @@ h1 {
   color: violet;
 }
 ```
-
-
-
-
-
-## OUTPUT: 
-Screenshot (77).png
-
-## RESULT:
-The program for designing a standard calculator using HTML, CSS and JavaScript is executed successfully.
