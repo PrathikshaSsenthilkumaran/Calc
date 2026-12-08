@@ -106,7 +106,8 @@ function Delete()
     var x = document.getElementById('t1').value;
     document.getElementById('t1').value = x.slice(0, -1);
 }
-
+```
+calc.css
 ```
 calc.css
 
@@ -174,6 +175,8 @@ h1 {
   color: violet;
 }
 ```
+
+
 
 
 
