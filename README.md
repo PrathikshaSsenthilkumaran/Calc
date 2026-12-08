@@ -26,86 +26,6 @@ Publish the website in Localhost.
 
 ## PROGRAM :
 ```
-calc.html
-<html>
-<head>
-  <title>My Calculator</title>
-  <link rel="stylesheet" href="calc.css">
-</head>
-<body>
-  <h1>prathiksha.S-(26002593)</h1>
-
-  <div class="parent">
-    <h2>MY CALCULATOR</h2>
-    
-<input type="text" id="display" readonly>
-
-<br><br>
-
-<button onclick="Append('1')">1</button>
-<button onclick="Append('2')">2</button>
-<button onclick="Append('3')">3</button>
-<button onclick="Append('+')">+</button>
-
-<br>
-
-<button onclick="Append('4')">4</button>
-<button onclick="Append('5')">5</button>
-<button onclick="Append('6')">6</button>
-<button onclick="Append('-')">-</button>
-
-<br>
-
-<button onclick="Append('7')">7</button>
-<button onclick="Append('8')">8</button>
-<button onclick="Append('9')">9</button>
-<button onclick="Append('*')">*</button>
-
-<br>
-
-<button onclick="Append('0')">0</button>
-<button onclick="Append('.')">.</button>
-<button onclick="Result()">=</button>
-<button onclick="Append('/')">/</button>
-
-<br>
-
-<button class="special" onclick="Clear()">AC</button>
-<button class="special" onclick="Del()">DEL</button>
-
-</div>
-
-</body>
-</html>
-```
-calc.js
-<html>
-<head>
-<title>Interactivity</title>
-
-<script>
-function Append(x)
-{
-    document.getElementById('t1').value+=x;
-}
-
-function Result()
-{
-    var expr=document.getElementById('t1').value;
-    document.getElementById('t1').value=eval(expr);
-}
-
-function AC()
-{
-    document.getElementById('t1').value='';
-}
-function Delete()
-{
-    var x = document.getElementById('t1').value;
-    document.getElementById('t1').value = x.slice(0, -1);
-}
-</script>
-```
 calc.css
 body {
   background:pink;
@@ -171,3 +91,87 @@ h1 {
   color: violet;
 }
 ```
+calc.html
+<html>
+<head>
+  <title>My Calculator</title>
+  <link rel="stylesheet" href="calc.css">
+</head>
+<body>
+  <h1>prathiksha.S-(26002593)</h1>
+
+  <div class="parent">
+    <h2>MY CALCULATOR</h2>
+    
+<input type="text" id="display" readonly>
+
+<br><br>
+
+<button onclick="Append('1')">1</button>
+<button onclick="Append('2')">2</button>
+<button onclick="Append('3')">3</button>
+<button onclick="Append('+')">+</button>
+
+<br>
+
+<button onclick="Append('4')">4</button>
+<button onclick="Append('5')">5</button>
+<button onclick="Append('6')">6</button>
+<button onclick="Append('-')">-</button>
+
+<br>
+
+<button onclick="Append('7')">7</button>
+<button onclick="Append('8')">8</button>
+<button onclick="Append('9')">9</button>
+<button onclick="Append('*')">*</button>
+
+<br>
+
+<button onclick="Append('0')">0</button>
+<button onclick="Append('.')">.</button>
+<button onclick="Result()">=</button>
+<button onclick="Append('/')">/</button>
+
+<br>
+
+<button class="special" onclick="Clear()">AC</button>
+<button class="special" onclick="Del()">DEL</button>
+
+</div>
+
+</body>
+</html>
+
+```
+calc.js
+<html>
+<head>
+<title>Interactivity</title>
+
+<script>
+function Append(x)
+{
+    document.getElementById('t1').value+=x;
+}
+
+function Result()
+{
+    var expr=document.getElementById('t1').value;
+    document.getElementById('t1').value=eval(expr);
+}
+
+function AC()
+{
+    document.getElementById('t1').value='';
+}
+function Delete()
+{
+    var x = document.getElementById('t1').value;
+    document.getElementById('t1').value = x.slice(0, -1);
+}
+</script>
+```
+
+#OUTPUT:
+![alt text](<Screenshot (77).png>)
