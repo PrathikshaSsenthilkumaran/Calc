@@ -27,7 +27,7 @@ Publish the website in Localhost.
 ## PROGRAM :
 ```
 calc.html
-```
+
 <html>
 <head>
   <title>My Calculator</title>
@@ -80,7 +80,7 @@ calc.html
 </html>
 ```
 calc.js
-```
+
 <html>
 <head>
 <title>Interactivity</title>
@@ -109,7 +109,7 @@ function Delete()
 
 ```
 calc.css
-```
+
 body {
   background:pink;
   font-family: "Segoe UI", Arial, sans-serif;
