@@ -27,148 +27,140 @@ Publish the website in Localhost.
 ## PROGRAM :
 ```
 <html>
-<head>
-  <title>My Calculator</title>
-  <link rel="stylesheet" href="calc.css">
-  <script>
-function Append(x)
-{
-    document.getElementById('t1').value+=x;
+    <head>
+        <title>MY Calculator</title>
+        <script src="calc.js"></script>
+        <link rel="stylesheet" href="calc.css">
+    </head>
+    <body align="center">
+        <nav>
+            prathiksha s(26002593)
+        </nav>
+       <div class="calculate">
+            <h1>Calculator</h1>
+            <input type="text" id="t1" disabled>
+            <br><br>
+            <div class="cal-row">
+                <div class="row1">
+                    <button onclick="calculate(1)">1</button>
+                    <button onclick="calculate(2)">2</button>
+                    <button onclick="calculate(3)">3</button>
+                    <button onclick="calculate('+')">+</button>
+                </div>
+                <div class="row2">                                      
+                                
+                    <button onclick="calculate(4)">4</button>
+                    <button onclick="calculate(5)">5</button>
+                    <button onclick="calculate(6)">6</button>
+                    <button onclick="calculate('-')">-</button>
+                </div>
+                <div class="row3">
+               
+                    <button onclick="calculate(7)">7</button>
+                    <button onclick="calculate(8)">8</button>
+                    <button onclick="calculate(9)">9</button>
+                    <button onclick="calculate('*')">*</button>
+                </div>
+                <div class="row4">
+                    <button onclick="AC()">AC</button>
+                    <button onclick="calculate(0)">0</button>
+                    <button onclick="Result('=')">=</button>
+                    <button onclick="calculate('/')">/</button>
+                </div>
+                 
+            
+               
+            </div>
+     
+        </div>
+    </body>
+function calculate(x) {
+  document.getElementById('t1').value += x;
 }
 
-function Result()
-{
-    var expr=document.getElementById('t1').value;
-    document.getElementById('t1').value=eval(expr);
+function Result() {
+  var expr = document.getElementById('t1').value;
+  document.getElementById('t1').value = eval(expr);
 }
 
-function AC()
-{
-    document.getElementById('t1').value='';
+function AC() {
+  document.getElementById('t1').value = '';
 }
-function Delete()
-{
-    var x = document.getElementById('t1').value;
-    document.getElementById('t1').value = x.slice(0, -1);
+
+function Delete() {
+  var x = document.getElementById('t1').value;
+  document.getElementById('t1').value = x.slice(0, -1);
 }
-</script>
-
-</head>
-<body>
-  <h1>prathiksha.S-(26002593)</h1>
-
-  <div class="parent">
-    <h2>MY CALCULATOR</h2>
-    
-<input type="text" id="t1" readonly>
-
-<br><br>
-
-<button onclick="Append('1')">1</button>
-<button onclick="Append('2')">2</button>
-<button onclick="Append('3')">3</button>
-<button onclick="Append('+')">+</button>
-
-<br>
-
-<button onclick="Append('4')">4</button>
-<button onclick="Append('5')">5</button>
-<button onclick="Append('6')">6</button>
-<button onclick="Append('-')">-</button>
-
-<br>
-
-<button onclick="Append('7')">7</button>
-<button onclick="Append('8')">8</button>
-<button onclick="Append('9')">9</button>
-<button onclick="Append('*')">*</button>
-
-<br>
-
-<button onclick="Append('0')">0</button>
-<button onclick="Append('.')">.</button>
-<button onclick="Result()">=</button>
-<button onclick="Append('/')">/</button>
-
-<br>
-
-<button onclick="AC()">AC</button>
-<button onclick="Delete()">DEL</button>
-
-</div>
-
-</body>
-</html>
-<style>
 body {
-  background:pink;
-  font-family: "Segoe UI", Arial, sans-serif;
-  text-align: center;
-  margin:30px;
-  padding:30px;
-  
+    font-family: Arial, sans-serif;
+    background-color:cyan;
+    margin:0;
+    height:100vh;
+    justify-content:centre;
+    align-items:center;
+    
 }
 
-.parent{
-  width: 500px;
-  margin: 100px auto;
-  padding: 20px;
-  background:transparent;
-  border:4px solid black;
-  border-radius: 20px;
-  box-shadow:  10px 25px rgba(0, 0, 0, 0.25);
+.calculate
+{
+    
+
+    border-style: solid;
+    width: 300px;
+    top:50%;
+    left:50%;
+    padding: 10px;
+    border-radius: 10px;
+    
+}
+
+}
+nav
+{
+    color:greenrgb(0, 0, 0);
+    font-size: medium;
+    width: 100%;
+    top:0;
+    right:0;
+    text-align:center;
+    position: fixed;
+}
+.row1
+{
+    display: flex;
+    margin:10;
+    justify-content: space-evenly;
+}
+.row2
+{
+    display: flex;
+    margin: 10;
+    justify-content: space-evenly;
+}
+.row3
+{
+    display: flex;
+    margin:10;
+    justify-content: space-evenly;
+}
+.row4
+{
+    display: flex;
+    margin:10;
+    justify-content: space-evenly;
+}
+body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
 }
 
 
-#t1 {
-  width: 100%;
-  height: 50px;
-  font-size: 24px;
-  text-align: right;
-  padding: 5px 10px;
-  border: 2px solid black;
-  border-radius: 10px;
-}
-
-button {
-  width: 55px;
-  height: 55px;
-  margin: 8px;
-  font-size: 20px;
-  border: none;
-  border-radius: 12px;
-  background:goldenrod;
-  color: white;
-  cursor: pointer;
-}
-
-button:hover {
-  background:pink;
-}
-
-button:active {
-  transform: scale(0.92);
-}
-
-.special {
-  background:black;
-}
-
-
-
-.special:hover {
-  background:black;
-}
-
-h1 {
-  color: violet;
-}
-<\style>
 
 ```
 
 #OUTPUT:
-![alt text](<Screenshot (80).png>)
+![alt text](<Screenshot (90).png>)
 
 
 
